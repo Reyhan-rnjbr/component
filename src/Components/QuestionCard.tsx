@@ -9,7 +9,7 @@ const QuestionCard = ({ title, children }: QuestionProps): JSX.Element => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="bg-white w-[620px] shadow-md rounded-xl pt-[24px] px-[24px] mb-[32px] flex flex-col transition-all duration-300">
+    <div className="bg-white w-[620px] shadow-md rounded-xl pt-[24px] pb-[24px] px-[24px] mb-[32px] flex flex-col transition-all duration-300">
       {/* header (title + button) */}
       <div className="flex justify-between items-center">
         <h4 className="text-gray-700 font-medium">{title}</h4>
